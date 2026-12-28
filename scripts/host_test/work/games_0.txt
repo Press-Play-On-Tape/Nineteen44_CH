@@ -1,0 +1,10 @@
+part 0, easy, game 0: mission 21, score 703, 37 s
+part 0, easy, game 1: mission 24, score 789, 42 s
+part 0, easy, game 2: mission 11, score 356, 41 s
+part 0, easy, game 3: mission 6, score 176, 40 s
+part 0, easy, game 4: mission 11, score 394, 42 s
+part 0, easy, game 5: mission 31, score 931, 0 s
+part 0, easy, game 6 (kept alive): mission 7, score 271, 44 s
+part 0, easy, game 7 (kept alive): mission 31, score 47, 0 s
+part 0: 104 missions finished, the longest 54 s
+passed

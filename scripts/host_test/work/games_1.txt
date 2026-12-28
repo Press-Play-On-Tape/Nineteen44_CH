@@ -1,0 +1,10 @@
+part 1, medium, game 0: mission 3, score 110, 40 s
+part 1, medium, game 1: mission 6, score 205, 34 s
+part 1, medium, game 2: mission 9, score 277, 36 s
+part 1, medium, game 3: mission 14, score 340, 50 s
+part 1, medium, game 4: mission 7, score 220, 33 s
+part 1, medium, game 5: mission 6, score 161, 36 s
+part 1, medium, game 6 (kept alive): mission 7, score 291, 37 s
+part 1, medium, game 7 (kept alive): mission 61, score 43, 0 s
+part 1: 45 missions finished, the longest 57 s
+passed

@@ -1,0 +1,85 @@
+// Made by scripts/make_art.py from art/*.png: do not edit.
+
+#pragma once
+#include <stdint.h>
+
+namespace Images {
+    extern const uint8_t * const Ace[17];
+    constexpr uint8_t Ace_W = 21, Ace_H = 21;
+    extern const uint8_t Badge[];
+    constexpr uint8_t Badge_W = 34, Badge_H = 24;
+    extern const uint8_t Bomber[];
+    constexpr uint8_t Bomber_W = 41, Bomber_H = 31;
+    extern const uint8_t Bullet_Ace[];
+    constexpr uint8_t Bullet_Ace_W = 5, Bullet_Ace_H = 5;
+    extern const uint8_t Bullet_Enemy[];
+    constexpr uint8_t Bullet_Enemy_W = 4, Bullet_Enemy_H = 4;
+    extern const uint8_t Bullet_Player[];
+    constexpr uint8_t Bullet_Player_W = 7, Bullet_Player_H = 5;
+    extern const uint8_t Bullet_Single[];
+    constexpr uint8_t Bullet_Single_W = 3, Bullet_Single_H = 4;
+    extern const uint8_t Cloud_1[];
+    constexpr uint8_t Cloud_1_W = 46, Cloud_1_H = 24;
+    extern const uint8_t Cloud_2[];
+    constexpr uint8_t Cloud_2_W = 34, Cloud_2_H = 18;
+    extern const uint8_t Coast[];
+    constexpr uint8_t Coast_W = 22, Coast_H = 92;
+    extern const uint8_t Destroyer[];
+    constexpr uint8_t Destroyer_W = 19, Destroyer_H = 62;
+    extern const uint8_t * const Explosion[7];
+    constexpr uint8_t Explosion_W = 25, Explosion_H = 25;
+    extern const uint8_t * const Fighter[17];
+    constexpr uint8_t Fighter_W = 21, Fighter_H = 21;
+    extern const uint8_t Gun[];
+    constexpr uint8_t Gun_W = 9, Gun_H = 9;
+    extern const uint8_t Island_1[];
+    constexpr uint8_t Island_1_W = 48, Island_1_H = 42;
+    extern const uint8_t Island_2[];
+    constexpr uint8_t Island_2_W = 36, Island_2_H = 32;
+    extern const uint8_t Island_3[];
+    constexpr uint8_t Island_3_W = 58, Island_3_H = 60;
+    extern const uint8_t Item_Bullets[];
+    constexpr uint8_t Item_Bullets_W = 13, Item_Bullets_H = 13;
+    extern const uint8_t Item_Fuel[];
+    constexpr uint8_t Item_Fuel_W = 13, Item_Fuel_H = 13;
+    extern const uint8_t Item_Health[];
+    constexpr uint8_t Item_Health_W = 13, Item_Health_H = 13;
+    extern const uint8_t Item_Power[];
+    constexpr uint8_t Item_Power_W = 13, Item_Power_H = 13;
+    extern const uint8_t Launch_1[];
+    constexpr uint8_t Launch_1_W = 11, Launch_1_H = 15;
+    extern const uint8_t Launch_2[];
+    constexpr uint8_t Launch_2_W = 11, Launch_2_H = 13;
+    extern const uint8_t * const Player[3];
+    constexpr uint8_t Player_W = 29, Player_H = 25;
+    extern const uint8_t * const Player_Fall[4];
+    constexpr uint8_t Player_Fall_W = 25, Player_Fall_H = 25;
+    extern const uint8_t * const Player_Loop[12];
+    constexpr uint8_t Player_Loop_W = 33, Player_Loop_H = 33;
+    extern const uint8_t Splash_Arrow[];
+    constexpr uint8_t Splash_Arrow_W = 5, Splash_Arrow_H = 8;
+    extern const uint8_t Splash_PPOT[];
+    constexpr uint8_t Splash_PPOT_W = 65, Splash_PPOT_H = 32;
+    extern const uint8_t Splash_Spindle[];
+    constexpr uint8_t Splash_Spindle_W = 2, Splash_Spindle_H = 8;
+    extern const uint8_t * const Splash_Water[4];
+    constexpr uint8_t Splash_Water_W = 15, Splash_Water_H = 15;
+    extern const uint8_t Star[];
+    constexpr uint8_t Star_W = 19, Star_H = 19;
+    extern const uint8_t Title_Logo[];
+    constexpr uint8_t Title_Logo_W = 112, Title_Logo_H = 62;
+    extern const uint8_t Wave_1[];
+    constexpr uint8_t Wave_1_W = 9, Wave_1_H = 3;
+    extern const uint8_t Wave_2[];
+    constexpr uint8_t Wave_2_W = 9, Wave_2_H = 3;
+    extern const uint8_t Word_Aces[];
+    constexpr uint8_t Word_Aces_W = 62, Word_Aces_H = 24;
+    extern const uint8_t Word_Complete[];
+    constexpr uint8_t Word_Complete_W = 62, Word_Complete_H = 22;
+    extern const uint8_t Word_Game[];
+    constexpr uint8_t Word_Game_W = 124, Word_Game_H = 35;
+    extern const uint8_t Word_Over[];
+    constexpr uint8_t Word_Over_W = 122, Word_Over_H = 35;
+    extern const uint8_t Word_Success[];
+    constexpr uint8_t Word_Success_W = 64, Word_Success_H = 22;
+}

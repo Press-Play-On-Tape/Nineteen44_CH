@@ -1,0 +1,2 @@
+the sharpest turn is 3.0 degrees a frame (the Arduboy's were 45 or 90)
+passed

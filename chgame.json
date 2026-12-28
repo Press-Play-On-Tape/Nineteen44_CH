@@ -1,0 +1,16 @@
+{
+  "id": "nineteen44",
+  "title": "NINETEEN 44",
+  "author": "Filmote",
+  "version": "1.0.0",
+  "description": "Return to Midway! Shoot down the fighters, bombers and destroyers, loop the loop out of trouble, and pick up fuel, health and ammunition before they run out.",
+  "genre": "Shooter",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "D-pad", "action": "Fly / choose the level / change initials"},
+    {"control": "A", "action": "Fire (tap or hold) / start"},
+    {"control": "B", "action": "Loop the loop / credits"},
+    {"control": "SELECT", "action": "Title: sound on or off"},
+    {"control": "START", "action": "Pause (hold: back to the game menu)"}
+  ]
+}
